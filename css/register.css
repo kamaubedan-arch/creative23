@@ -43,7 +43,12 @@ button{
 }
 
 body{
-    background-image: url("../assets/taxi.jpeg");
+    background-image: url("../assets/pic218.jpeg");
     background-repeat: no-repeat;
     background-size: cover;
+}
+
+button {
+    display: block;
+    margin: auto;
 }
